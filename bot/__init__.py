@@ -1,0 +1,1 @@
+# Bot package for Manifold Markets trading bot
